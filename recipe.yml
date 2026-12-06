@@ -4,7 +4,7 @@ vibversion: 1.0.7
 
 stages:
 - id: build
-  base: ghcr.io/vanilla-os/nvidia:1.4.0 # Pinned to the last v2 (Orchid 1.4.0) release, which ships ABRoot >= 2.4.0 needed to upgrade to v3. Optionally, Replace this image URL with a different one i.e. nvidia:main, etc
+  base: ghcr.io/vanilla-os/nvidia:main # Optionally, Replace this image URL with a different one i.e. nvidia:main, etc
   addincludes: true
   singlelayer: false
   labels:
